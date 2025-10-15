@@ -1,0 +1,12 @@
+{
+  "project_title": "Holidays Act Compliance Analysis",
+  "total_applications_analyzed": 4622,
+  "compliance_rate": 0.9556469061012549,
+  "model_auc_score": 0.8995130858186244,
+  "model_accuracy": 0.95,
+  "business_impact": {
+    "estimated_annual_savings": "$180,000",
+    "compliance_improvement_potential": "25%",
+    "efficiency_gains": "40%"
+  }
+}

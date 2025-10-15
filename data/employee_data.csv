@@ -1,0 +1,1001 @@
+employee_id,department,region,employment_type,start_date
+EMP0000,Retail,Bay of Plenty,Permanent,2020-03-12
+EMP0001,Hospitality,Bay of Plenty,Permanent,2021-04-11
+EMP0002,Construction,Canterbury,Fixed-term,2020-04-09
+EMP0003,Construction,Bay of Plenty,Casual,2021-05-06
+EMP0004,Manufacturing,Wellington,Permanent,2020-10-03
+EMP0005,Healthcare,Waikato,Permanent,2020-09-09
+EMP0006,Retail,Auckland,Permanent,2020-02-28
+EMP0007,Education,Waikato,Casual,2022-02-21
+EMP0008,Manufacturing,Canterbury,Permanent,2020-08-31
+EMP0009,Healthcare,Canterbury,Fixed-term,2021-10-08
+EMP0010,Hospitality,Auckland,Permanent,2021-01-22
+EMP0011,Healthcare,Waikato,Permanent,2022-02-15
+EMP0012,Education,Bay of Plenty,Permanent,2020-04-01
+EMP0013,Retail,Waikato,Permanent,2022-07-31
+EMP0014,Construction,Auckland,Permanent,2022-05-21
+EMP0015,Retail,Wellington,Permanent,2021-07-19
+EMP0016,Education,Waikato,Permanent,2021-12-03
+EMP0017,Education,Wellington,Permanent,2020-07-20
+EMP0018,Manufacturing,Waikato,Permanent,2022-03-26
+EMP0019,Manufacturing,Waikato,Permanent,2020-10-22
+EMP0020,Hospitality,Bay of Plenty,Permanent,2020-02-22
+EMP0021,Education,Auckland,Permanent,2021-01-14
+EMP0022,Hospitality,Auckland,Permanent,2022-03-23
+EMP0023,Healthcare,Auckland,Casual,2020-12-09
+EMP0024,Healthcare,Waikato,Permanent,2020-03-03
+EMP0025,Construction,Canterbury,Fixed-term,2021-11-05
+EMP0026,Construction,Auckland,Permanent,2021-05-04
+EMP0027,Education,Auckland,Casual,2020-07-19
+EMP0028,Retail,Wellington,Permanent,2021-05-17
+EMP0029,Manufacturing,Bay of Plenty,Fixed-term,2022-05-21
+EMP0030,Manufacturing,Canterbury,Permanent,2022-01-08
+EMP0031,Hospitality,Canterbury,Fixed-term,2020-08-05
+EMP0032,Manufacturing,Canterbury,Permanent,2020-01-15
+EMP0033,Education,Wellington,Permanent,2021-11-21
+EMP0034,Healthcare,Waikato,Permanent,2022-06-18
+EMP0035,Manufacturing,Bay of Plenty,Permanent,2022-01-18
+EMP0036,Construction,Bay of Plenty,Permanent,2020-06-08
+EMP0037,Construction,Canterbury,Permanent,2021-07-31
+EMP0038,Education,Bay of Plenty,Permanent,2021-10-07
+EMP0039,Retail,Waikato,Permanent,2020-12-05
+EMP0040,Manufacturing,Canterbury,Permanent,2020-12-13
+EMP0041,Healthcare,Auckland,Permanent,2020-10-09
+EMP0042,Manufacturing,Auckland,Fixed-term,2022-01-14
+EMP0043,Construction,Canterbury,Permanent,2021-11-07
+EMP0044,Healthcare,Canterbury,Permanent,2021-10-25
+EMP0045,Construction,Auckland,Permanent,2022-04-09
+EMP0046,Healthcare,Wellington,Casual,2021-05-24
+EMP0047,Education,Canterbury,Permanent,2021-09-16
+EMP0048,Healthcare,Canterbury,Permanent,2021-10-03
+EMP0049,Retail,Bay of Plenty,Permanent,2021-01-19
+EMP0050,Construction,Wellington,Permanent,2021-12-30
+EMP0051,Manufacturing,Waikato,Permanent,2020-07-02
+EMP0052,Construction,Auckland,Fixed-term,2020-10-06
+EMP0053,Hospitality,Waikato,Casual,2022-09-08
+EMP0054,Construction,Auckland,Permanent,2020-07-05
+EMP0055,Manufacturing,Bay of Plenty,Fixed-term,2022-02-02
+EMP0056,Construction,Waikato,Permanent,2022-08-20
+EMP0057,Construction,Waikato,Permanent,2022-03-30
+EMP0058,Healthcare,Auckland,Permanent,2021-07-04
+EMP0059,Education,Auckland,Permanent,2022-08-10
+EMP0060,Healthcare,Wellington,Casual,2022-09-16
+EMP0061,Education,Canterbury,Permanent,2020-05-23
+EMP0062,Education,Auckland,Permanent,2022-05-30
+EMP0063,Education,Auckland,Permanent,2021-10-13
+EMP0064,Hospitality,Bay of Plenty,Fixed-term,2020-01-09
+EMP0065,Healthcare,Canterbury,Fixed-term,2020-07-26
+EMP0066,Construction,Waikato,Fixed-term,2020-04-29
+EMP0067,Healthcare,Waikato,Permanent,2022-08-25
+EMP0068,Retail,Waikato,Permanent,2020-04-21
+EMP0069,Manufacturing,Auckland,Permanent,2022-05-10
+EMP0070,Education,Wellington,Permanent,2020-06-11
+EMP0071,Hospitality,Auckland,Permanent,2021-08-02
+EMP0072,Healthcare,Bay of Plenty,Permanent,2021-05-18
+EMP0073,Construction,Auckland,Permanent,2021-11-18
+EMP0074,Retail,Canterbury,Permanent,2021-01-09
+EMP0075,Manufacturing,Bay of Plenty,Permanent,2022-02-14
+EMP0076,Construction,Canterbury,Fixed-term,2022-03-08
+EMP0077,Healthcare,Waikato,Permanent,2021-04-25
+EMP0078,Hospitality,Waikato,Fixed-term,2021-10-20
+EMP0079,Retail,Canterbury,Fixed-term,2021-05-26
+EMP0080,Healthcare,Waikato,Casual,2021-04-21
+EMP0081,Manufacturing,Bay of Plenty,Fixed-term,2022-06-10
+EMP0082,Healthcare,Bay of Plenty,Casual,2021-05-11
+EMP0083,Manufacturing,Bay of Plenty,Permanent,2021-11-30
+EMP0084,Healthcare,Waikato,Permanent,2022-09-07
+EMP0085,Healthcare,Canterbury,Permanent,2022-03-03
+EMP0086,Education,Wellington,Casual,2021-11-16
+EMP0087,Education,Wellington,Permanent,2021-05-04
+EMP0088,Education,Wellington,Fixed-term,2022-07-17
+EMP0089,Healthcare,Canterbury,Fixed-term,2020-02-08
+EMP0090,Hospitality,Wellington,Fixed-term,2022-05-16
+EMP0091,Education,Auckland,Permanent,2022-04-07
+EMP0092,Education,Auckland,Permanent,2020-01-20
+EMP0093,Healthcare,Waikato,Fixed-term,2020-05-22
+EMP0094,Retail,Wellington,Permanent,2021-12-27
+EMP0095,Manufacturing,Canterbury,Permanent,2021-07-28
+EMP0096,Manufacturing,Bay of Plenty,Fixed-term,2021-07-23
+EMP0097,Manufacturing,Auckland,Permanent,2022-04-17
+EMP0098,Manufacturing,Canterbury,Permanent,2022-09-19
+EMP0099,Hospitality,Waikato,Permanent,2020-01-05
+EMP0100,Retail,Bay of Plenty,Permanent,2020-12-15
+EMP0101,Construction,Waikato,Permanent,2021-01-04
+EMP0102,Retail,Wellington,Permanent,2021-10-18
+EMP0103,Construction,Waikato,Fixed-term,2020-12-11
+EMP0104,Hospitality,Wellington,Casual,2022-03-01
+EMP0105,Healthcare,Waikato,Permanent,2020-02-27
+EMP0106,Education,Auckland,Permanent,2020-04-05
+EMP0107,Manufacturing,Auckland,Permanent,2022-06-03
+EMP0108,Healthcare,Bay of Plenty,Fixed-term,2021-03-22
+EMP0109,Hospitality,Bay of Plenty,Permanent,2020-03-16
+EMP0110,Education,Canterbury,Fixed-term,2021-11-27
+EMP0111,Hospitality,Waikato,Permanent,2020-04-03
+EMP0112,Manufacturing,Waikato,Permanent,2022-06-30
+EMP0113,Education,Wellington,Permanent,2021-07-04
+EMP0114,Retail,Auckland,Permanent,2020-12-22
+EMP0115,Education,Wellington,Casual,2020-04-09
+EMP0116,Education,Waikato,Permanent,2022-01-31
+EMP0117,Construction,Wellington,Permanent,2020-11-20
+EMP0118,Hospitality,Waikato,Permanent,2020-12-01
+EMP0119,Education,Auckland,Fixed-term,2020-06-08
+EMP0120,Construction,Waikato,Permanent,2021-11-20
+EMP0121,Construction,Waikato,Permanent,2022-08-14
+EMP0122,Construction,Canterbury,Casual,2022-04-14
+EMP0123,Healthcare,Auckland,Permanent,2020-02-12
+EMP0124,Retail,Bay of Plenty,Permanent,2021-08-29
+EMP0125,Manufacturing,Wellington,Permanent,2022-01-23
+EMP0126,Construction,Auckland,Permanent,2021-08-27
+EMP0127,Education,Wellington,Permanent,2021-02-21
+EMP0128,Construction,Auckland,Permanent,2022-04-05
+EMP0129,Hospitality,Wellington,Permanent,2021-02-16
+EMP0130,Retail,Auckland,Fixed-term,2022-01-30
+EMP0131,Retail,Wellington,Permanent,2022-07-08
+EMP0132,Construction,Auckland,Fixed-term,2021-07-01
+EMP0133,Education,Auckland,Fixed-term,2021-10-25
+EMP0134,Manufacturing,Bay of Plenty,Permanent,2021-11-25
+EMP0135,Hospitality,Auckland,Permanent,2022-03-08
+EMP0136,Healthcare,Auckland,Permanent,2022-05-29
+EMP0137,Healthcare,Bay of Plenty,Fixed-term,2020-06-25
+EMP0138,Retail,Waikato,Casual,2022-07-03
+EMP0139,Retail,Auckland,Permanent,2021-12-18
+EMP0140,Retail,Canterbury,Permanent,2020-05-23
+EMP0141,Hospitality,Bay of Plenty,Permanent,2020-01-25
+EMP0142,Retail,Canterbury,Permanent,2021-07-18
+EMP0143,Healthcare,Bay of Plenty,Casual,2020-07-04
+EMP0144,Manufacturing,Wellington,Permanent,2020-08-02
+EMP0145,Hospitality,Canterbury,Fixed-term,2022-01-20
+EMP0146,Retail,Auckland,Fixed-term,2021-05-06
+EMP0147,Healthcare,Bay of Plenty,Fixed-term,2020-06-22
+EMP0148,Hospitality,Wellington,Permanent,2022-03-05
+EMP0149,Education,Wellington,Permanent,2020-06-13
+EMP0150,Manufacturing,Canterbury,Permanent,2020-12-30
+EMP0151,Healthcare,Waikato,Permanent,2020-11-22
+EMP0152,Healthcare,Bay of Plenty,Fixed-term,2020-03-10
+EMP0153,Retail,Canterbury,Fixed-term,2020-06-30
+EMP0154,Construction,Wellington,Casual,2020-02-08
+EMP0155,Manufacturing,Canterbury,Permanent,2022-01-23
+EMP0156,Retail,Wellington,Fixed-term,2021-03-31
+EMP0157,Hospitality,Auckland,Fixed-term,2021-01-21
+EMP0158,Hospitality,Waikato,Casual,2020-07-09
+EMP0159,Retail,Auckland,Permanent,2022-07-17
+EMP0160,Manufacturing,Bay of Plenty,Casual,2021-07-09
+EMP0161,Hospitality,Bay of Plenty,Permanent,2020-05-28
+EMP0162,Manufacturing,Bay of Plenty,Casual,2020-08-16
+EMP0163,Retail,Canterbury,Permanent,2021-03-16
+EMP0164,Education,Auckland,Permanent,2020-05-22
+EMP0165,Healthcare,Bay of Plenty,Permanent,2020-09-15
+EMP0166,Healthcare,Canterbury,Permanent,2022-01-05
+EMP0167,Manufacturing,Waikato,Permanent,2021-01-07
+EMP0168,Education,Waikato,Permanent,2021-10-09
+EMP0169,Education,Waikato,Permanent,2022-01-01
+EMP0170,Hospitality,Auckland,Permanent,2022-07-11
+EMP0171,Manufacturing,Auckland,Permanent,2021-12-24
+EMP0172,Hospitality,Waikato,Permanent,2022-06-27
+EMP0173,Manufacturing,Canterbury,Fixed-term,2021-08-16
+EMP0174,Construction,Bay of Plenty,Permanent,2021-03-25
+EMP0175,Education,Wellington,Permanent,2020-01-05
+EMP0176,Healthcare,Auckland,Permanent,2020-08-26
+EMP0177,Healthcare,Canterbury,Permanent,2020-03-03
+EMP0178,Healthcare,Canterbury,Fixed-term,2021-04-05
+EMP0179,Healthcare,Wellington,Permanent,2021-05-25
+EMP0180,Healthcare,Bay of Plenty,Permanent,2021-06-01
+EMP0181,Retail,Auckland,Permanent,2021-10-06
+EMP0182,Manufacturing,Canterbury,Permanent,2022-09-23
+EMP0183,Hospitality,Bay of Plenty,Fixed-term,2020-03-23
+EMP0184,Healthcare,Bay of Plenty,Permanent,2022-05-27
+EMP0185,Healthcare,Canterbury,Permanent,2022-02-10
+EMP0186,Manufacturing,Auckland,Permanent,2022-03-10
+EMP0187,Education,Waikato,Permanent,2021-07-04
+EMP0188,Education,Wellington,Permanent,2020-04-27
+EMP0189,Construction,Canterbury,Permanent,2022-08-18
+EMP0190,Manufacturing,Waikato,Permanent,2022-01-03
+EMP0191,Construction,Auckland,Permanent,2022-02-05
+EMP0192,Hospitality,Bay of Plenty,Permanent,2020-03-15
+EMP0193,Construction,Waikato,Casual,2020-11-01
+EMP0194,Education,Wellington,Permanent,2022-05-08
+EMP0195,Construction,Wellington,Permanent,2020-06-14
+EMP0196,Healthcare,Waikato,Permanent,2020-04-15
+EMP0197,Construction,Auckland,Casual,2022-06-18
+EMP0198,Education,Auckland,Permanent,2021-05-22
+EMP0199,Retail,Bay of Plenty,Casual,2020-02-22
+EMP0200,Education,Bay of Plenty,Permanent,2020-02-12
+EMP0201,Construction,Canterbury,Permanent,2021-10-24
+EMP0202,Construction,Waikato,Permanent,2021-11-26
+EMP0203,Healthcare,Canterbury,Fixed-term,2021-10-28
+EMP0204,Hospitality,Wellington,Permanent,2020-02-20
+EMP0205,Construction,Bay of Plenty,Permanent,2021-08-26
+EMP0206,Education,Bay of Plenty,Permanent,2022-04-17
+EMP0207,Healthcare,Bay of Plenty,Permanent,2020-12-11
+EMP0208,Manufacturing,Wellington,Permanent,2021-12-30
+EMP0209,Hospitality,Canterbury,Permanent,2020-09-05
+EMP0210,Healthcare,Canterbury,Casual,2021-07-26
+EMP0211,Healthcare,Wellington,Fixed-term,2020-01-08
+EMP0212,Healthcare,Canterbury,Permanent,2021-12-19
+EMP0213,Manufacturing,Wellington,Fixed-term,2020-03-18
+EMP0214,Education,Bay of Plenty,Permanent,2021-11-29
+EMP0215,Construction,Canterbury,Fixed-term,2022-01-19
+EMP0216,Construction,Waikato,Permanent,2021-05-20
+EMP0217,Manufacturing,Canterbury,Permanent,2020-07-10
+EMP0218,Healthcare,Bay of Plenty,Permanent,2020-02-08
+EMP0219,Healthcare,Auckland,Permanent,2021-04-18
+EMP0220,Manufacturing,Waikato,Permanent,2021-06-08
+EMP0221,Retail,Auckland,Permanent,2020-03-07
+EMP0222,Healthcare,Bay of Plenty,Permanent,2020-08-15
+EMP0223,Manufacturing,Wellington,Permanent,2022-07-24
+EMP0224,Healthcare,Waikato,Permanent,2021-02-28
+EMP0225,Hospitality,Waikato,Permanent,2022-01-07
+EMP0226,Construction,Canterbury,Casual,2022-01-10
+EMP0227,Healthcare,Auckland,Permanent,2020-10-03
+EMP0228,Manufacturing,Waikato,Fixed-term,2021-03-21
+EMP0229,Manufacturing,Auckland,Permanent,2020-08-30
+EMP0230,Hospitality,Waikato,Casual,2020-01-06
+EMP0231,Education,Waikato,Casual,2020-01-04
+EMP0232,Manufacturing,Auckland,Permanent,2022-09-24
+EMP0233,Construction,Auckland,Fixed-term,2021-12-15
+EMP0234,Education,Canterbury,Fixed-term,2021-10-06
+EMP0235,Manufacturing,Wellington,Permanent,2022-02-25
+EMP0236,Retail,Auckland,Fixed-term,2020-05-19
+EMP0237,Healthcare,Wellington,Fixed-term,2021-07-03
+EMP0238,Hospitality,Canterbury,Casual,2022-04-24
+EMP0239,Construction,Canterbury,Permanent,2021-11-20
+EMP0240,Education,Bay of Plenty,Permanent,2020-06-20
+EMP0241,Education,Bay of Plenty,Permanent,2021-08-18
+EMP0242,Healthcare,Bay of Plenty,Permanent,2022-02-15
+EMP0243,Construction,Canterbury,Permanent,2022-03-27
+EMP0244,Hospitality,Waikato,Casual,2020-11-29
+EMP0245,Hospitality,Canterbury,Casual,2021-08-10
+EMP0246,Construction,Canterbury,Casual,2020-11-15
+EMP0247,Manufacturing,Waikato,Fixed-term,2022-04-19
+EMP0248,Construction,Auckland,Fixed-term,2022-04-07
+EMP0249,Manufacturing,Canterbury,Permanent,2020-01-05
+EMP0250,Construction,Canterbury,Permanent,2021-07-27
+EMP0251,Retail,Auckland,Fixed-term,2020-03-29
+EMP0252,Education,Canterbury,Permanent,2022-05-14
+EMP0253,Healthcare,Auckland,Permanent,2021-05-17
+EMP0254,Education,Bay of Plenty,Casual,2022-08-04
+EMP0255,Construction,Canterbury,Permanent,2022-08-25
+EMP0256,Education,Waikato,Fixed-term,2021-10-30
+EMP0257,Healthcare,Waikato,Fixed-term,2022-07-11
+EMP0258,Retail,Bay of Plenty,Permanent,2020-04-06
+EMP0259,Hospitality,Bay of Plenty,Fixed-term,2020-10-15
+EMP0260,Manufacturing,Waikato,Permanent,2021-06-05
+EMP0261,Hospitality,Canterbury,Fixed-term,2020-04-27
+EMP0262,Manufacturing,Bay of Plenty,Permanent,2020-08-15
+EMP0263,Hospitality,Waikato,Permanent,2020-06-05
+EMP0264,Hospitality,Bay of Plenty,Permanent,2022-04-23
+EMP0265,Hospitality,Wellington,Permanent,2021-09-18
+EMP0266,Construction,Waikato,Permanent,2022-03-21
+EMP0267,Construction,Bay of Plenty,Fixed-term,2020-09-10
+EMP0268,Education,Wellington,Casual,2021-01-30
+EMP0269,Education,Bay of Plenty,Permanent,2020-07-28
+EMP0270,Healthcare,Auckland,Permanent,2022-04-07
+EMP0271,Construction,Waikato,Permanent,2020-11-19
+EMP0272,Hospitality,Bay of Plenty,Fixed-term,2020-04-15
+EMP0273,Healthcare,Waikato,Permanent,2022-06-23
+EMP0274,Manufacturing,Canterbury,Fixed-term,2020-10-22
+EMP0275,Healthcare,Canterbury,Permanent,2022-03-24
+EMP0276,Hospitality,Bay of Plenty,Permanent,2021-02-23
+EMP0277,Manufacturing,Auckland,Permanent,2022-08-07
+EMP0278,Construction,Bay of Plenty,Permanent,2020-11-04
+EMP0279,Healthcare,Wellington,Fixed-term,2020-04-26
+EMP0280,Education,Auckland,Permanent,2020-08-31
+EMP0281,Healthcare,Wellington,Casual,2021-01-20
+EMP0282,Education,Canterbury,Fixed-term,2021-06-12
+EMP0283,Construction,Canterbury,Permanent,2020-06-27
+EMP0284,Manufacturing,Auckland,Permanent,2021-12-10
+EMP0285,Hospitality,Auckland,Permanent,2020-03-03
+EMP0286,Construction,Wellington,Permanent,2021-04-13
+EMP0287,Healthcare,Auckland,Casual,2021-11-19
+EMP0288,Retail,Waikato,Permanent,2020-12-25
+EMP0289,Healthcare,Auckland,Permanent,2022-09-16
+EMP0290,Construction,Canterbury,Fixed-term,2020-11-13
+EMP0291,Manufacturing,Bay of Plenty,Permanent,2021-04-21
+EMP0292,Manufacturing,Canterbury,Permanent,2021-08-12
+EMP0293,Construction,Wellington,Permanent,2022-09-14
+EMP0294,Healthcare,Wellington,Permanent,2022-08-04
+EMP0295,Retail,Auckland,Permanent,2020-02-24
+EMP0296,Construction,Wellington,Permanent,2022-05-27
+EMP0297,Education,Waikato,Fixed-term,2020-02-24
+EMP0298,Retail,Wellington,Fixed-term,2020-01-08
+EMP0299,Healthcare,Auckland,Permanent,2022-09-10
+EMP0300,Construction,Bay of Plenty,Permanent,2022-01-30
+EMP0301,Hospitality,Canterbury,Fixed-term,2021-08-26
+EMP0302,Education,Canterbury,Permanent,2020-03-18
+EMP0303,Manufacturing,Canterbury,Casual,2021-05-14
+EMP0304,Hospitality,Bay of Plenty,Permanent,2022-04-02
+EMP0305,Education,Wellington,Permanent,2020-05-30
+EMP0306,Hospitality,Canterbury,Permanent,2022-07-03
+EMP0307,Retail,Bay of Plenty,Permanent,2021-05-28
+EMP0308,Healthcare,Bay of Plenty,Permanent,2022-01-15
+EMP0309,Education,Canterbury,Permanent,2021-01-30
+EMP0310,Retail,Bay of Plenty,Permanent,2020-09-12
+EMP0311,Manufacturing,Auckland,Permanent,2022-07-28
+EMP0312,Construction,Waikato,Casual,2020-12-29
+EMP0313,Healthcare,Wellington,Permanent,2020-02-28
+EMP0314,Manufacturing,Auckland,Permanent,2020-07-27
+EMP0315,Manufacturing,Auckland,Permanent,2020-08-24
+EMP0316,Healthcare,Auckland,Permanent,2020-08-22
+EMP0317,Manufacturing,Waikato,Permanent,2020-01-29
+EMP0318,Hospitality,Wellington,Permanent,2020-03-15
+EMP0319,Manufacturing,Wellington,Permanent,2020-02-11
+EMP0320,Retail,Auckland,Permanent,2020-01-17
+EMP0321,Hospitality,Auckland,Permanent,2021-08-10
+EMP0322,Hospitality,Wellington,Permanent,2020-01-27
+EMP0323,Healthcare,Canterbury,Permanent,2020-09-24
+EMP0324,Hospitality,Auckland,Permanent,2022-06-24
+EMP0325,Hospitality,Auckland,Permanent,2021-04-20
+EMP0326,Manufacturing,Wellington,Permanent,2020-05-09
+EMP0327,Retail,Canterbury,Permanent,2021-11-23
+EMP0328,Retail,Canterbury,Permanent,2020-05-28
+EMP0329,Construction,Canterbury,Permanent,2020-04-22
+EMP0330,Construction,Canterbury,Casual,2020-02-24
+EMP0331,Manufacturing,Bay of Plenty,Permanent,2022-01-31
+EMP0332,Retail,Waikato,Permanent,2020-08-31
+EMP0333,Construction,Auckland,Permanent,2020-12-30
+EMP0334,Construction,Wellington,Permanent,2021-03-25
+EMP0335,Hospitality,Auckland,Permanent,2020-01-17
+EMP0336,Healthcare,Auckland,Fixed-term,2021-09-07
+EMP0337,Education,Auckland,Permanent,2020-05-10
+EMP0338,Education,Bay of Plenty,Permanent,2021-03-10
+EMP0339,Manufacturing,Wellington,Permanent,2021-09-04
+EMP0340,Retail,Canterbury,Casual,2022-08-14
+EMP0341,Healthcare,Wellington,Permanent,2021-05-11
+EMP0342,Retail,Canterbury,Fixed-term,2021-10-22
+EMP0343,Healthcare,Bay of Plenty,Permanent,2021-12-10
+EMP0344,Healthcare,Wellington,Permanent,2021-10-16
+EMP0345,Construction,Wellington,Permanent,2021-06-21
+EMP0346,Education,Auckland,Permanent,2022-09-07
+EMP0347,Manufacturing,Wellington,Permanent,2020-11-30
+EMP0348,Hospitality,Auckland,Permanent,2022-04-19
+EMP0349,Education,Canterbury,Casual,2021-08-16
+EMP0350,Manufacturing,Waikato,Fixed-term,2021-02-05
+EMP0351,Construction,Wellington,Permanent,2021-06-09
+EMP0352,Construction,Waikato,Permanent,2020-04-07
+EMP0353,Construction,Bay of Plenty,Permanent,2022-09-12
+EMP0354,Retail,Auckland,Permanent,2022-09-08
+EMP0355,Healthcare,Bay of Plenty,Permanent,2020-01-16
+EMP0356,Hospitality,Wellington,Fixed-term,2021-03-25
+EMP0357,Construction,Wellington,Casual,2020-09-07
+EMP0358,Hospitality,Bay of Plenty,Permanent,2021-08-30
+EMP0359,Construction,Canterbury,Casual,2020-01-29
+EMP0360,Manufacturing,Auckland,Permanent,2020-09-01
+EMP0361,Retail,Auckland,Permanent,2022-01-17
+EMP0362,Healthcare,Wellington,Permanent,2020-12-24
+EMP0363,Retail,Bay of Plenty,Fixed-term,2021-11-19
+EMP0364,Construction,Bay of Plenty,Permanent,2021-10-31
+EMP0365,Education,Waikato,Fixed-term,2020-10-19
+EMP0366,Healthcare,Auckland,Casual,2022-09-01
+EMP0367,Healthcare,Auckland,Permanent,2022-08-21
+EMP0368,Retail,Canterbury,Casual,2020-03-01
+EMP0369,Hospitality,Canterbury,Permanent,2022-03-17
+EMP0370,Manufacturing,Canterbury,Casual,2020-08-13
+EMP0371,Healthcare,Waikato,Permanent,2021-08-06
+EMP0372,Retail,Bay of Plenty,Permanent,2022-06-03
+EMP0373,Construction,Bay of Plenty,Permanent,2020-04-16
+EMP0374,Education,Auckland,Permanent,2022-01-22
+EMP0375,Education,Canterbury,Fixed-term,2021-05-31
+EMP0376,Hospitality,Auckland,Permanent,2020-01-20
+EMP0377,Education,Auckland,Permanent,2021-05-04
+EMP0378,Construction,Wellington,Permanent,2020-05-24
+EMP0379,Construction,Canterbury,Permanent,2020-04-29
+EMP0380,Hospitality,Auckland,Permanent,2022-06-28
+EMP0381,Hospitality,Wellington,Permanent,2022-08-09
+EMP0382,Construction,Canterbury,Permanent,2021-10-10
+EMP0383,Construction,Auckland,Fixed-term,2020-06-18
+EMP0384,Healthcare,Auckland,Permanent,2022-08-12
+EMP0385,Education,Waikato,Permanent,2020-11-23
+EMP0386,Construction,Bay of Plenty,Permanent,2022-07-02
+EMP0387,Manufacturing,Bay of Plenty,Permanent,2022-08-30
+EMP0388,Retail,Bay of Plenty,Casual,2020-04-23
+EMP0389,Hospitality,Bay of Plenty,Casual,2020-11-18
+EMP0390,Education,Canterbury,Fixed-term,2020-10-15
+EMP0391,Manufacturing,Canterbury,Fixed-term,2020-04-01
+EMP0392,Healthcare,Canterbury,Fixed-term,2021-11-11
+EMP0393,Hospitality,Canterbury,Permanent,2021-11-23
+EMP0394,Education,Waikato,Permanent,2021-02-25
+EMP0395,Retail,Bay of Plenty,Fixed-term,2022-04-05
+EMP0396,Healthcare,Canterbury,Fixed-term,2021-03-01
+EMP0397,Education,Canterbury,Permanent,2021-07-04
+EMP0398,Education,Waikato,Permanent,2021-08-11
+EMP0399,Hospitality,Waikato,Permanent,2020-08-11
+EMP0400,Hospitality,Canterbury,Casual,2020-01-17
+EMP0401,Education,Waikato,Permanent,2020-12-30
+EMP0402,Construction,Canterbury,Fixed-term,2021-08-08
+EMP0403,Healthcare,Wellington,Permanent,2021-07-25
+EMP0404,Manufacturing,Bay of Plenty,Permanent,2020-07-14
+EMP0405,Retail,Waikato,Permanent,2021-12-31
+EMP0406,Healthcare,Waikato,Permanent,2022-06-24
+EMP0407,Manufacturing,Auckland,Permanent,2020-04-29
+EMP0408,Construction,Wellington,Fixed-term,2021-12-04
+EMP0409,Hospitality,Waikato,Fixed-term,2020-08-14
+EMP0410,Retail,Bay of Plenty,Permanent,2020-01-29
+EMP0411,Construction,Auckland,Permanent,2020-03-19
+EMP0412,Construction,Canterbury,Permanent,2021-06-21
+EMP0413,Education,Wellington,Casual,2022-09-03
+EMP0414,Construction,Bay of Plenty,Fixed-term,2020-09-27
+EMP0415,Hospitality,Bay of Plenty,Permanent,2022-03-10
+EMP0416,Education,Waikato,Permanent,2021-06-22
+EMP0417,Construction,Auckland,Casual,2021-03-15
+EMP0418,Retail,Bay of Plenty,Casual,2022-09-02
+EMP0419,Hospitality,Canterbury,Casual,2021-10-20
+EMP0420,Healthcare,Bay of Plenty,Casual,2020-09-13
+EMP0421,Education,Waikato,Fixed-term,2020-06-10
+EMP0422,Hospitality,Canterbury,Permanent,2022-03-03
+EMP0423,Retail,Wellington,Fixed-term,2020-07-26
+EMP0424,Construction,Waikato,Permanent,2021-10-18
+EMP0425,Hospitality,Bay of Plenty,Permanent,2020-01-27
+EMP0426,Manufacturing,Wellington,Fixed-term,2021-01-21
+EMP0427,Hospitality,Waikato,Permanent,2022-04-07
+EMP0428,Education,Canterbury,Permanent,2021-06-10
+EMP0429,Healthcare,Auckland,Permanent,2022-05-01
+EMP0430,Retail,Auckland,Permanent,2022-08-13
+EMP0431,Manufacturing,Bay of Plenty,Permanent,2020-12-09
+EMP0432,Construction,Bay of Plenty,Permanent,2022-02-27
+EMP0433,Education,Wellington,Permanent,2021-08-29
+EMP0434,Manufacturing,Canterbury,Permanent,2022-03-11
+EMP0435,Retail,Auckland,Permanent,2020-08-01
+EMP0436,Construction,Auckland,Permanent,2022-06-07
+EMP0437,Manufacturing,Waikato,Fixed-term,2021-12-14
+EMP0438,Education,Waikato,Permanent,2020-08-12
+EMP0439,Healthcare,Auckland,Permanent,2022-07-17
+EMP0440,Hospitality,Waikato,Permanent,2020-04-12
+EMP0441,Education,Wellington,Permanent,2020-05-22
+EMP0442,Education,Wellington,Permanent,2020-10-31
+EMP0443,Construction,Bay of Plenty,Fixed-term,2022-06-20
+EMP0444,Healthcare,Auckland,Permanent,2021-02-19
+EMP0445,Healthcare,Wellington,Casual,2022-04-19
+EMP0446,Education,Waikato,Fixed-term,2020-11-13
+EMP0447,Construction,Canterbury,Fixed-term,2022-06-18
+EMP0448,Manufacturing,Wellington,Fixed-term,2022-06-13
+EMP0449,Construction,Auckland,Permanent,2020-01-14
+EMP0450,Construction,Wellington,Permanent,2020-03-27
+EMP0451,Retail,Bay of Plenty,Permanent,2020-08-30
+EMP0452,Education,Canterbury,Casual,2020-12-21
+EMP0453,Hospitality,Bay of Plenty,Fixed-term,2021-11-25
+EMP0454,Construction,Waikato,Permanent,2022-07-02
+EMP0455,Construction,Bay of Plenty,Casual,2022-05-22
+EMP0456,Construction,Canterbury,Permanent,2022-01-24
+EMP0457,Construction,Bay of Plenty,Permanent,2022-08-16
+EMP0458,Healthcare,Waikato,Permanent,2021-12-25
+EMP0459,Education,Bay of Plenty,Fixed-term,2022-03-15
+EMP0460,Retail,Waikato,Permanent,2021-06-15
+EMP0461,Retail,Wellington,Fixed-term,2021-08-30
+EMP0462,Healthcare,Waikato,Permanent,2022-05-15
+EMP0463,Retail,Wellington,Permanent,2022-07-20
+EMP0464,Manufacturing,Wellington,Casual,2020-07-04
+EMP0465,Manufacturing,Bay of Plenty,Permanent,2020-08-24
+EMP0466,Education,Bay of Plenty,Fixed-term,2022-05-16
+EMP0467,Education,Waikato,Casual,2021-08-21
+EMP0468,Education,Waikato,Permanent,2020-01-02
+EMP0469,Hospitality,Bay of Plenty,Permanent,2021-07-06
+EMP0470,Manufacturing,Waikato,Permanent,2020-01-14
+EMP0471,Healthcare,Waikato,Permanent,2022-04-17
+EMP0472,Healthcare,Canterbury,Permanent,2020-01-28
+EMP0473,Education,Canterbury,Permanent,2021-03-24
+EMP0474,Retail,Waikato,Casual,2020-10-29
+EMP0475,Construction,Wellington,Permanent,2020-09-26
+EMP0476,Education,Bay of Plenty,Permanent,2022-05-11
+EMP0477,Healthcare,Auckland,Permanent,2022-02-14
+EMP0478,Construction,Waikato,Fixed-term,2021-07-29
+EMP0479,Manufacturing,Waikato,Permanent,2020-04-16
+EMP0480,Hospitality,Bay of Plenty,Permanent,2020-10-31
+EMP0481,Healthcare,Waikato,Permanent,2021-01-01
+EMP0482,Manufacturing,Waikato,Permanent,2022-07-04
+EMP0483,Education,Wellington,Permanent,2020-10-19
+EMP0484,Retail,Wellington,Permanent,2020-04-28
+EMP0485,Construction,Bay of Plenty,Casual,2022-04-16
+EMP0486,Healthcare,Auckland,Permanent,2020-01-12
+EMP0487,Education,Waikato,Casual,2020-08-03
+EMP0488,Construction,Canterbury,Permanent,2020-08-04
+EMP0489,Education,Bay of Plenty,Fixed-term,2020-08-10
+EMP0490,Construction,Wellington,Permanent,2020-10-20
+EMP0491,Retail,Bay of Plenty,Permanent,2022-08-03
+EMP0492,Education,Waikato,Permanent,2020-12-06
+EMP0493,Healthcare,Bay of Plenty,Permanent,2021-05-31
+EMP0494,Manufacturing,Wellington,Permanent,2020-04-28
+EMP0495,Education,Canterbury,Permanent,2020-04-23
+EMP0496,Education,Auckland,Fixed-term,2020-10-29
+EMP0497,Healthcare,Waikato,Permanent,2020-12-10
+EMP0498,Manufacturing,Waikato,Permanent,2020-05-26
+EMP0499,Manufacturing,Bay of Plenty,Permanent,2020-12-26
+EMP0500,Education,Waikato,Permanent,2021-12-04
+EMP0501,Manufacturing,Auckland,Fixed-term,2020-03-29
+EMP0502,Hospitality,Auckland,Permanent,2020-06-07
+EMP0503,Healthcare,Canterbury,Fixed-term,2021-01-15
+EMP0504,Manufacturing,Waikato,Permanent,2021-03-29
+EMP0505,Education,Wellington,Fixed-term,2020-10-05
+EMP0506,Construction,Bay of Plenty,Fixed-term,2020-12-09
+EMP0507,Manufacturing,Auckland,Permanent,2020-03-05
+EMP0508,Retail,Wellington,Permanent,2022-07-05
+EMP0509,Construction,Waikato,Permanent,2021-02-20
+EMP0510,Healthcare,Auckland,Permanent,2020-04-11
+EMP0511,Education,Canterbury,Permanent,2021-09-13
+EMP0512,Manufacturing,Wellington,Fixed-term,2022-02-15
+EMP0513,Construction,Bay of Plenty,Fixed-term,2022-03-26
+EMP0514,Education,Waikato,Permanent,2020-06-02
+EMP0515,Healthcare,Waikato,Permanent,2020-10-30
+EMP0516,Hospitality,Waikato,Permanent,2020-02-12
+EMP0517,Manufacturing,Wellington,Fixed-term,2021-03-02
+EMP0518,Hospitality,Bay of Plenty,Permanent,2020-12-01
+EMP0519,Hospitality,Waikato,Casual,2022-03-14
+EMP0520,Construction,Canterbury,Permanent,2022-02-27
+EMP0521,Hospitality,Canterbury,Permanent,2022-06-11
+EMP0522,Retail,Bay of Plenty,Permanent,2021-06-22
+EMP0523,Hospitality,Waikato,Permanent,2020-05-23
+EMP0524,Education,Waikato,Fixed-term,2020-01-02
+EMP0525,Healthcare,Bay of Plenty,Permanent,2020-12-10
+EMP0526,Manufacturing,Canterbury,Permanent,2020-04-17
+EMP0527,Education,Bay of Plenty,Permanent,2022-08-16
+EMP0528,Healthcare,Wellington,Permanent,2022-08-09
+EMP0529,Retail,Waikato,Permanent,2022-02-13
+EMP0530,Manufacturing,Auckland,Permanent,2021-11-15
+EMP0531,Education,Canterbury,Permanent,2022-07-06
+EMP0532,Manufacturing,Bay of Plenty,Fixed-term,2022-06-23
+EMP0533,Education,Auckland,Permanent,2022-09-10
+EMP0534,Education,Auckland,Fixed-term,2021-08-06
+EMP0535,Healthcare,Wellington,Permanent,2021-08-02
+EMP0536,Education,Canterbury,Fixed-term,2020-06-15
+EMP0537,Education,Auckland,Permanent,2021-11-06
+EMP0538,Education,Auckland,Permanent,2021-08-03
+EMP0539,Healthcare,Canterbury,Fixed-term,2021-11-03
+EMP0540,Hospitality,Auckland,Permanent,2022-03-15
+EMP0541,Construction,Waikato,Permanent,2021-06-06
+EMP0542,Education,Auckland,Permanent,2021-05-23
+EMP0543,Healthcare,Auckland,Casual,2022-03-13
+EMP0544,Hospitality,Wellington,Permanent,2021-01-08
+EMP0545,Hospitality,Auckland,Permanent,2022-09-25
+EMP0546,Retail,Canterbury,Permanent,2020-04-11
+EMP0547,Education,Bay of Plenty,Permanent,2022-01-13
+EMP0548,Hospitality,Auckland,Permanent,2020-03-13
+EMP0549,Healthcare,Canterbury,Permanent,2022-09-25
+EMP0550,Retail,Bay of Plenty,Permanent,2021-10-03
+EMP0551,Retail,Bay of Plenty,Permanent,2020-06-08
+EMP0552,Hospitality,Wellington,Permanent,2022-03-22
+EMP0553,Hospitality,Wellington,Permanent,2022-04-17
+EMP0554,Education,Waikato,Permanent,2020-07-27
+EMP0555,Construction,Wellington,Permanent,2020-04-25
+EMP0556,Manufacturing,Waikato,Permanent,2021-03-28
+EMP0557,Hospitality,Bay of Plenty,Permanent,2020-11-06
+EMP0558,Education,Auckland,Fixed-term,2020-01-12
+EMP0559,Healthcare,Waikato,Casual,2021-05-29
+EMP0560,Manufacturing,Bay of Plenty,Permanent,2021-09-18
+EMP0561,Manufacturing,Bay of Plenty,Fixed-term,2020-09-04
+EMP0562,Retail,Auckland,Fixed-term,2020-05-28
+EMP0563,Retail,Wellington,Fixed-term,2022-03-10
+EMP0564,Healthcare,Bay of Plenty,Fixed-term,2021-07-03
+EMP0565,Retail,Wellington,Permanent,2022-03-14
+EMP0566,Healthcare,Wellington,Permanent,2020-12-26
+EMP0567,Hospitality,Wellington,Casual,2022-08-26
+EMP0568,Healthcare,Canterbury,Fixed-term,2021-12-02
+EMP0569,Education,Waikato,Fixed-term,2020-09-18
+EMP0570,Construction,Canterbury,Permanent,2020-11-11
+EMP0571,Hospitality,Waikato,Permanent,2020-08-26
+EMP0572,Healthcare,Wellington,Permanent,2021-03-04
+EMP0573,Construction,Wellington,Fixed-term,2020-05-13
+EMP0574,Construction,Waikato,Fixed-term,2021-02-02
+EMP0575,Hospitality,Canterbury,Permanent,2020-05-09
+EMP0576,Construction,Wellington,Casual,2022-09-04
+EMP0577,Education,Auckland,Permanent,2020-09-09
+EMP0578,Manufacturing,Auckland,Casual,2022-02-20
+EMP0579,Healthcare,Bay of Plenty,Permanent,2021-04-27
+EMP0580,Healthcare,Auckland,Permanent,2021-04-26
+EMP0581,Hospitality,Wellington,Permanent,2020-03-19
+EMP0582,Retail,Bay of Plenty,Permanent,2022-03-10
+EMP0583,Retail,Bay of Plenty,Casual,2021-06-15
+EMP0584,Education,Bay of Plenty,Permanent,2021-01-24
+EMP0585,Hospitality,Canterbury,Permanent,2020-02-29
+EMP0586,Construction,Canterbury,Permanent,2022-07-18
+EMP0587,Education,Auckland,Permanent,2022-02-17
+EMP0588,Education,Bay of Plenty,Permanent,2021-04-07
+EMP0589,Healthcare,Canterbury,Permanent,2020-05-28
+EMP0590,Healthcare,Waikato,Permanent,2022-06-01
+EMP0591,Retail,Auckland,Permanent,2021-09-06
+EMP0592,Healthcare,Bay of Plenty,Permanent,2022-03-30
+EMP0593,Hospitality,Waikato,Permanent,2021-02-25
+EMP0594,Education,Bay of Plenty,Fixed-term,2021-07-27
+EMP0595,Hospitality,Canterbury,Permanent,2020-04-01
+EMP0596,Manufacturing,Bay of Plenty,Permanent,2021-10-06
+EMP0597,Manufacturing,Wellington,Permanent,2021-02-08
+EMP0598,Manufacturing,Bay of Plenty,Fixed-term,2022-04-05
+EMP0599,Hospitality,Auckland,Permanent,2022-09-12
+EMP0600,Education,Bay of Plenty,Casual,2020-12-03
+EMP0601,Hospitality,Bay of Plenty,Permanent,2021-04-09
+EMP0602,Construction,Auckland,Permanent,2021-12-03
+EMP0603,Hospitality,Waikato,Permanent,2021-09-20
+EMP0604,Education,Waikato,Fixed-term,2021-09-15
+EMP0605,Retail,Wellington,Permanent,2022-01-14
+EMP0606,Hospitality,Waikato,Fixed-term,2021-07-07
+EMP0607,Hospitality,Wellington,Fixed-term,2020-04-14
+EMP0608,Healthcare,Auckland,Casual,2020-05-09
+EMP0609,Retail,Bay of Plenty,Permanent,2020-08-29
+EMP0610,Education,Waikato,Fixed-term,2020-10-10
+EMP0611,Construction,Wellington,Permanent,2021-12-26
+EMP0612,Healthcare,Auckland,Permanent,2022-05-05
+EMP0613,Hospitality,Canterbury,Permanent,2022-07-28
+EMP0614,Healthcare,Bay of Plenty,Permanent,2020-07-18
+EMP0615,Healthcare,Canterbury,Permanent,2021-03-10
+EMP0616,Construction,Auckland,Casual,2020-10-03
+EMP0617,Education,Waikato,Permanent,2021-02-02
+EMP0618,Construction,Canterbury,Permanent,2021-05-05
+EMP0619,Education,Bay of Plenty,Permanent,2020-12-17
+EMP0620,Education,Waikato,Fixed-term,2021-10-09
+EMP0621,Healthcare,Auckland,Permanent,2022-08-03
+EMP0622,Construction,Auckland,Permanent,2022-04-15
+EMP0623,Manufacturing,Auckland,Permanent,2021-01-12
+EMP0624,Manufacturing,Wellington,Permanent,2021-11-06
+EMP0625,Retail,Canterbury,Casual,2021-01-08
+EMP0626,Hospitality,Bay of Plenty,Casual,2022-06-30
+EMP0627,Retail,Wellington,Permanent,2022-02-21
+EMP0628,Healthcare,Wellington,Permanent,2021-10-26
+EMP0629,Construction,Waikato,Permanent,2021-09-17
+EMP0630,Manufacturing,Waikato,Permanent,2021-12-25
+EMP0631,Retail,Canterbury,Fixed-term,2022-06-06
+EMP0632,Hospitality,Canterbury,Permanent,2020-08-09
+EMP0633,Healthcare,Waikato,Casual,2021-06-13
+EMP0634,Hospitality,Bay of Plenty,Permanent,2021-09-29
+EMP0635,Manufacturing,Waikato,Permanent,2020-09-12
+EMP0636,Manufacturing,Canterbury,Permanent,2022-05-09
+EMP0637,Hospitality,Bay of Plenty,Permanent,2021-06-24
+EMP0638,Hospitality,Waikato,Fixed-term,2021-08-29
+EMP0639,Construction,Waikato,Fixed-term,2021-11-13
+EMP0640,Hospitality,Bay of Plenty,Fixed-term,2021-05-29
+EMP0641,Manufacturing,Canterbury,Permanent,2020-01-30
+EMP0642,Retail,Auckland,Fixed-term,2020-04-20
+EMP0643,Education,Wellington,Permanent,2020-05-08
+EMP0644,Retail,Bay of Plenty,Fixed-term,2022-06-18
+EMP0645,Construction,Wellington,Permanent,2021-04-17
+EMP0646,Education,Bay of Plenty,Fixed-term,2020-08-18
+EMP0647,Construction,Canterbury,Permanent,2020-04-21
+EMP0648,Hospitality,Auckland,Permanent,2021-08-20
+EMP0649,Education,Wellington,Fixed-term,2020-01-12
+EMP0650,Healthcare,Auckland,Casual,2021-01-11
+EMP0651,Retail,Canterbury,Fixed-term,2022-01-04
+EMP0652,Manufacturing,Canterbury,Casual,2020-05-11
+EMP0653,Hospitality,Waikato,Fixed-term,2021-06-19
+EMP0654,Manufacturing,Canterbury,Permanent,2022-01-11
+EMP0655,Hospitality,Bay of Plenty,Permanent,2022-07-30
+EMP0656,Retail,Waikato,Fixed-term,2020-01-20
+EMP0657,Healthcare,Waikato,Permanent,2021-05-29
+EMP0658,Hospitality,Wellington,Permanent,2022-06-18
+EMP0659,Manufacturing,Wellington,Permanent,2022-07-03
+EMP0660,Retail,Waikato,Permanent,2020-11-14
+EMP0661,Manufacturing,Canterbury,Permanent,2020-04-18
+EMP0662,Retail,Wellington,Fixed-term,2022-07-15
+EMP0663,Retail,Canterbury,Permanent,2022-01-09
+EMP0664,Manufacturing,Auckland,Permanent,2020-05-25
+EMP0665,Retail,Auckland,Permanent,2022-02-01
+EMP0666,Construction,Auckland,Casual,2022-03-23
+EMP0667,Healthcare,Auckland,Permanent,2021-10-21
+EMP0668,Construction,Waikato,Permanent,2020-05-16
+EMP0669,Education,Bay of Plenty,Permanent,2021-07-26
+EMP0670,Education,Wellington,Permanent,2021-09-10
+EMP0671,Healthcare,Bay of Plenty,Permanent,2022-05-26
+EMP0672,Construction,Bay of Plenty,Permanent,2021-06-30
+EMP0673,Manufacturing,Wellington,Fixed-term,2020-12-14
+EMP0674,Hospitality,Waikato,Fixed-term,2020-03-14
+EMP0675,Hospitality,Waikato,Permanent,2020-09-16
+EMP0676,Manufacturing,Wellington,Casual,2022-03-02
+EMP0677,Healthcare,Waikato,Fixed-term,2020-06-30
+EMP0678,Manufacturing,Waikato,Permanent,2021-07-22
+EMP0679,Retail,Auckland,Casual,2022-07-14
+EMP0680,Retail,Wellington,Permanent,2020-08-07
+EMP0681,Construction,Waikato,Fixed-term,2022-06-24
+EMP0682,Manufacturing,Wellington,Fixed-term,2021-08-04
+EMP0683,Retail,Auckland,Permanent,2021-11-26
+EMP0684,Construction,Waikato,Permanent,2022-05-24
+EMP0685,Healthcare,Bay of Plenty,Permanent,2022-07-17
+EMP0686,Construction,Wellington,Fixed-term,2020-07-21
+EMP0687,Retail,Bay of Plenty,Permanent,2021-05-06
+EMP0688,Manufacturing,Auckland,Permanent,2020-01-21
+EMP0689,Education,Bay of Plenty,Permanent,2021-12-30
+EMP0690,Hospitality,Auckland,Permanent,2022-05-06
+EMP0691,Hospitality,Waikato,Permanent,2021-02-28
+EMP0692,Healthcare,Wellington,Fixed-term,2022-06-13
+EMP0693,Education,Auckland,Fixed-term,2020-10-15
+EMP0694,Healthcare,Bay of Plenty,Permanent,2020-01-28
+EMP0695,Education,Canterbury,Permanent,2021-08-20
+EMP0696,Healthcare,Auckland,Permanent,2021-05-08
+EMP0697,Manufacturing,Wellington,Permanent,2022-05-02
+EMP0698,Hospitality,Wellington,Permanent,2020-02-26
+EMP0699,Education,Wellington,Permanent,2022-05-29
+EMP0700,Construction,Bay of Plenty,Fixed-term,2021-08-10
+EMP0701,Manufacturing,Waikato,Permanent,2021-09-02
+EMP0702,Construction,Auckland,Permanent,2021-01-25
+EMP0703,Hospitality,Waikato,Permanent,2020-03-08
+EMP0704,Manufacturing,Waikato,Permanent,2021-01-10
+EMP0705,Hospitality,Waikato,Fixed-term,2022-07-11
+EMP0706,Hospitality,Auckland,Permanent,2022-03-06
+EMP0707,Education,Auckland,Permanent,2022-07-09
+EMP0708,Manufacturing,Canterbury,Casual,2020-04-06
+EMP0709,Education,Waikato,Fixed-term,2021-11-09
+EMP0710,Retail,Auckland,Permanent,2021-03-02
+EMP0711,Construction,Bay of Plenty,Casual,2021-05-18
+EMP0712,Retail,Wellington,Permanent,2021-05-22
+EMP0713,Retail,Auckland,Permanent,2021-08-19
+EMP0714,Healthcare,Wellington,Permanent,2021-04-12
+EMP0715,Manufacturing,Waikato,Permanent,2022-04-27
+EMP0716,Construction,Bay of Plenty,Casual,2021-09-17
+EMP0717,Construction,Auckland,Permanent,2021-06-03
+EMP0718,Hospitality,Waikato,Fixed-term,2021-09-04
+EMP0719,Retail,Canterbury,Fixed-term,2021-06-07
+EMP0720,Construction,Auckland,Permanent,2022-06-05
+EMP0721,Hospitality,Bay of Plenty,Fixed-term,2020-06-10
+EMP0722,Retail,Waikato,Fixed-term,2022-01-04
+EMP0723,Construction,Canterbury,Permanent,2020-05-10
+EMP0724,Healthcare,Waikato,Fixed-term,2022-07-18
+EMP0725,Education,Bay of Plenty,Casual,2021-04-20
+EMP0726,Hospitality,Auckland,Fixed-term,2021-03-09
+EMP0727,Manufacturing,Canterbury,Fixed-term,2021-01-11
+EMP0728,Construction,Wellington,Fixed-term,2022-05-25
+EMP0729,Healthcare,Bay of Plenty,Permanent,2022-09-08
+EMP0730,Construction,Waikato,Permanent,2022-09-12
+EMP0731,Hospitality,Waikato,Fixed-term,2020-07-08
+EMP0732,Healthcare,Bay of Plenty,Permanent,2021-06-29
+EMP0733,Healthcare,Canterbury,Permanent,2020-11-09
+EMP0734,Construction,Auckland,Permanent,2022-06-14
+EMP0735,Manufacturing,Auckland,Fixed-term,2021-10-12
+EMP0736,Manufacturing,Canterbury,Permanent,2021-12-24
+EMP0737,Hospitality,Wellington,Permanent,2022-07-24
+EMP0738,Retail,Auckland,Permanent,2020-01-01
+EMP0739,Construction,Waikato,Fixed-term,2022-03-25
+EMP0740,Manufacturing,Bay of Plenty,Permanent,2021-09-20
+EMP0741,Hospitality,Waikato,Casual,2021-04-04
+EMP0742,Healthcare,Auckland,Fixed-term,2022-04-24
+EMP0743,Education,Canterbury,Casual,2020-09-07
+EMP0744,Construction,Canterbury,Permanent,2022-06-06
+EMP0745,Manufacturing,Waikato,Permanent,2021-12-02
+EMP0746,Construction,Canterbury,Casual,2022-04-25
+EMP0747,Construction,Waikato,Permanent,2021-02-27
+EMP0748,Manufacturing,Wellington,Casual,2021-10-23
+EMP0749,Healthcare,Canterbury,Casual,2022-06-17
+EMP0750,Education,Canterbury,Fixed-term,2022-09-06
+EMP0751,Hospitality,Auckland,Permanent,2021-01-09
+EMP0752,Healthcare,Waikato,Permanent,2021-02-01
+EMP0753,Manufacturing,Bay of Plenty,Permanent,2022-07-24
+EMP0754,Healthcare,Auckland,Permanent,2021-01-10
+EMP0755,Retail,Auckland,Fixed-term,2022-03-31
+EMP0756,Construction,Auckland,Permanent,2020-08-09
+EMP0757,Healthcare,Waikato,Permanent,2022-09-14
+EMP0758,Education,Auckland,Permanent,2021-08-20
+EMP0759,Healthcare,Bay of Plenty,Fixed-term,2021-03-07
+EMP0760,Manufacturing,Waikato,Permanent,2021-07-29
+EMP0761,Manufacturing,Wellington,Permanent,2021-10-22
+EMP0762,Hospitality,Waikato,Permanent,2021-11-14
+EMP0763,Healthcare,Bay of Plenty,Permanent,2021-03-20
+EMP0764,Healthcare,Waikato,Fixed-term,2021-04-26
+EMP0765,Healthcare,Bay of Plenty,Permanent,2021-02-27
+EMP0766,Retail,Waikato,Permanent,2021-06-10
+EMP0767,Healthcare,Canterbury,Fixed-term,2021-08-27
+EMP0768,Manufacturing,Bay of Plenty,Permanent,2022-02-26
+EMP0769,Healthcare,Bay of Plenty,Permanent,2022-04-02
+EMP0770,Retail,Waikato,Permanent,2020-03-16
+EMP0771,Hospitality,Canterbury,Permanent,2020-07-12
+EMP0772,Education,Canterbury,Fixed-term,2022-02-07
+EMP0773,Manufacturing,Auckland,Permanent,2021-07-26
+EMP0774,Retail,Wellington,Casual,2021-04-11
+EMP0775,Retail,Wellington,Casual,2020-04-02
+EMP0776,Hospitality,Auckland,Permanent,2020-05-21
+EMP0777,Construction,Bay of Plenty,Permanent,2021-11-19
+EMP0778,Hospitality,Bay of Plenty,Permanent,2020-10-28
+EMP0779,Healthcare,Canterbury,Fixed-term,2022-05-14
+EMP0780,Education,Bay of Plenty,Permanent,2021-12-04
+EMP0781,Manufacturing,Wellington,Permanent,2021-01-16
+EMP0782,Healthcare,Auckland,Fixed-term,2022-03-27
+EMP0783,Healthcare,Auckland,Permanent,2022-03-29
+EMP0784,Construction,Auckland,Permanent,2021-12-04
+EMP0785,Construction,Canterbury,Permanent,2020-05-06
+EMP0786,Manufacturing,Bay of Plenty,Permanent,2021-09-11
+EMP0787,Construction,Waikato,Fixed-term,2022-08-14
+EMP0788,Hospitality,Bay of Plenty,Permanent,2020-08-27
+EMP0789,Healthcare,Bay of Plenty,Fixed-term,2022-09-14
+EMP0790,Education,Bay of Plenty,Permanent,2022-05-08
+EMP0791,Manufacturing,Bay of Plenty,Fixed-term,2021-11-19
+EMP0792,Retail,Wellington,Permanent,2020-11-19
+EMP0793,Manufacturing,Auckland,Permanent,2021-08-16
+EMP0794,Hospitality,Canterbury,Permanent,2022-07-24
+EMP0795,Retail,Auckland,Permanent,2021-01-12
+EMP0796,Construction,Auckland,Casual,2022-08-16
+EMP0797,Hospitality,Auckland,Permanent,2022-03-29
+EMP0798,Construction,Bay of Plenty,Permanent,2020-07-28
+EMP0799,Construction,Auckland,Permanent,2021-06-23
+EMP0800,Construction,Waikato,Permanent,2021-09-20
+EMP0801,Education,Bay of Plenty,Permanent,2022-06-30
+EMP0802,Manufacturing,Wellington,Permanent,2020-09-24
+EMP0803,Construction,Canterbury,Permanent,2022-03-23
+EMP0804,Education,Bay of Plenty,Permanent,2020-02-18
+EMP0805,Healthcare,Auckland,Permanent,2020-10-03
+EMP0806,Manufacturing,Canterbury,Permanent,2021-09-02
+EMP0807,Hospitality,Auckland,Permanent,2021-09-25
+EMP0808,Manufacturing,Waikato,Permanent,2022-03-10
+EMP0809,Construction,Canterbury,Fixed-term,2022-04-26
+EMP0810,Healthcare,Canterbury,Permanent,2022-04-04
+EMP0811,Manufacturing,Waikato,Permanent,2022-07-08
+EMP0812,Education,Waikato,Permanent,2020-07-14
+EMP0813,Hospitality,Auckland,Permanent,2020-05-27
+EMP0814,Construction,Bay of Plenty,Permanent,2022-07-02
+EMP0815,Retail,Canterbury,Permanent,2021-04-23
+EMP0816,Construction,Canterbury,Permanent,2022-03-16
+EMP0817,Hospitality,Wellington,Fixed-term,2021-03-15
+EMP0818,Retail,Auckland,Permanent,2021-09-16
+EMP0819,Hospitality,Wellington,Permanent,2021-01-10
+EMP0820,Construction,Canterbury,Casual,2022-02-10
+EMP0821,Education,Canterbury,Permanent,2020-12-28
+EMP0822,Construction,Wellington,Permanent,2020-09-18
+EMP0823,Construction,Bay of Plenty,Permanent,2021-06-25
+EMP0824,Education,Bay of Plenty,Fixed-term,2021-07-02
+EMP0825,Education,Waikato,Permanent,2020-03-27
+EMP0826,Manufacturing,Waikato,Casual,2020-07-19
+EMP0827,Healthcare,Bay of Plenty,Permanent,2021-03-06
+EMP0828,Manufacturing,Waikato,Permanent,2022-01-05
+EMP0829,Manufacturing,Waikato,Casual,2021-05-03
+EMP0830,Healthcare,Bay of Plenty,Permanent,2022-05-03
+EMP0831,Hospitality,Canterbury,Fixed-term,2022-06-17
+EMP0832,Education,Wellington,Permanent,2021-07-16
+EMP0833,Education,Auckland,Permanent,2021-01-17
+EMP0834,Retail,Bay of Plenty,Casual,2020-12-24
+EMP0835,Retail,Canterbury,Permanent,2022-08-16
+EMP0836,Hospitality,Canterbury,Permanent,2022-05-15
+EMP0837,Construction,Waikato,Permanent,2020-09-29
+EMP0838,Construction,Waikato,Permanent,2020-08-01
+EMP0839,Healthcare,Wellington,Permanent,2022-09-25
+EMP0840,Hospitality,Waikato,Fixed-term,2021-09-04
+EMP0841,Retail,Canterbury,Permanent,2020-03-31
+EMP0842,Hospitality,Wellington,Fixed-term,2021-11-15
+EMP0843,Retail,Bay of Plenty,Fixed-term,2021-05-01
+EMP0844,Retail,Bay of Plenty,Fixed-term,2020-01-20
+EMP0845,Healthcare,Wellington,Casual,2021-06-12
+EMP0846,Construction,Canterbury,Permanent,2021-09-11
+EMP0847,Retail,Waikato,Fixed-term,2021-11-25
+EMP0848,Education,Waikato,Permanent,2021-02-20
+EMP0849,Manufacturing,Canterbury,Permanent,2022-01-30
+EMP0850,Construction,Wellington,Fixed-term,2022-08-06
+EMP0851,Manufacturing,Canterbury,Permanent,2022-08-04
+EMP0852,Retail,Bay of Plenty,Permanent,2021-05-25
+EMP0853,Healthcare,Waikato,Permanent,2020-12-02
+EMP0854,Healthcare,Auckland,Fixed-term,2020-05-26
+EMP0855,Manufacturing,Canterbury,Permanent,2020-01-13
+EMP0856,Manufacturing,Bay of Plenty,Casual,2021-12-20
+EMP0857,Education,Bay of Plenty,Permanent,2022-04-14
+EMP0858,Manufacturing,Wellington,Permanent,2020-05-05
+EMP0859,Hospitality,Waikato,Fixed-term,2021-10-25
+EMP0860,Construction,Auckland,Fixed-term,2020-06-11
+EMP0861,Construction,Wellington,Permanent,2020-04-22
+EMP0862,Manufacturing,Canterbury,Fixed-term,2020-01-25
+EMP0863,Hospitality,Auckland,Permanent,2020-05-20
+EMP0864,Hospitality,Waikato,Permanent,2020-05-06
+EMP0865,Healthcare,Waikato,Fixed-term,2021-12-03
+EMP0866,Healthcare,Wellington,Permanent,2021-01-18
+EMP0867,Retail,Canterbury,Permanent,2022-02-09
+EMP0868,Manufacturing,Waikato,Permanent,2022-09-18
+EMP0869,Education,Bay of Plenty,Casual,2020-05-02
+EMP0870,Manufacturing,Wellington,Permanent,2021-01-09
+EMP0871,Education,Wellington,Permanent,2020-12-23
+EMP0872,Retail,Wellington,Permanent,2020-01-13
+EMP0873,Retail,Wellington,Permanent,2022-06-22
+EMP0874,Manufacturing,Canterbury,Permanent,2020-08-18
+EMP0875,Hospitality,Auckland,Permanent,2021-10-31
+EMP0876,Hospitality,Bay of Plenty,Permanent,2020-02-22
+EMP0877,Construction,Auckland,Fixed-term,2020-01-31
+EMP0878,Healthcare,Wellington,Permanent,2021-03-31
+EMP0879,Manufacturing,Waikato,Permanent,2022-05-31
+EMP0880,Manufacturing,Wellington,Fixed-term,2020-02-22
+EMP0881,Manufacturing,Waikato,Permanent,2021-04-15
+EMP0882,Education,Waikato,Permanent,2022-08-31
+EMP0883,Education,Wellington,Fixed-term,2021-09-30
+EMP0884,Construction,Auckland,Fixed-term,2021-08-13
+EMP0885,Healthcare,Auckland,Permanent,2020-06-02
+EMP0886,Education,Auckland,Permanent,2022-03-28
+EMP0887,Healthcare,Bay of Plenty,Casual,2022-04-11
+EMP0888,Hospitality,Waikato,Permanent,2021-07-30
+EMP0889,Construction,Canterbury,Permanent,2021-11-04
+EMP0890,Retail,Waikato,Fixed-term,2022-06-29
+EMP0891,Construction,Bay of Plenty,Permanent,2020-07-16
+EMP0892,Retail,Canterbury,Permanent,2021-11-28
+EMP0893,Education,Bay of Plenty,Permanent,2022-09-13
+EMP0894,Healthcare,Wellington,Permanent,2021-12-25
+EMP0895,Hospitality,Canterbury,Permanent,2022-07-17
+EMP0896,Retail,Canterbury,Casual,2021-03-06
+EMP0897,Healthcare,Auckland,Permanent,2022-09-05
+EMP0898,Construction,Waikato,Casual,2022-07-01
+EMP0899,Hospitality,Waikato,Fixed-term,2020-12-20
+EMP0900,Education,Canterbury,Permanent,2022-06-10
+EMP0901,Healthcare,Bay of Plenty,Permanent,2021-01-31
+EMP0902,Retail,Wellington,Permanent,2020-11-24
+EMP0903,Manufacturing,Canterbury,Fixed-term,2022-09-08
+EMP0904,Healthcare,Waikato,Permanent,2020-06-21
+EMP0905,Hospitality,Wellington,Permanent,2022-02-14
+EMP0906,Retail,Wellington,Fixed-term,2020-11-21
+EMP0907,Retail,Waikato,Permanent,2021-05-02
+EMP0908,Manufacturing,Auckland,Fixed-term,2020-09-08
+EMP0909,Construction,Canterbury,Permanent,2020-02-18
+EMP0910,Manufacturing,Wellington,Permanent,2022-03-25
+EMP0911,Hospitality,Wellington,Permanent,2021-11-07
+EMP0912,Manufacturing,Wellington,Permanent,2022-05-17
+EMP0913,Manufacturing,Wellington,Permanent,2021-01-21
+EMP0914,Manufacturing,Auckland,Casual,2022-06-02
+EMP0915,Hospitality,Canterbury,Fixed-term,2021-01-12
+EMP0916,Retail,Wellington,Permanent,2022-05-01
+EMP0917,Retail,Auckland,Permanent,2021-11-28
+EMP0918,Retail,Canterbury,Permanent,2021-11-12
+EMP0919,Construction,Auckland,Permanent,2020-05-13
+EMP0920,Hospitality,Auckland,Fixed-term,2022-08-11
+EMP0921,Retail,Auckland,Permanent,2021-06-11
+EMP0922,Construction,Bay of Plenty,Permanent,2021-10-08
+EMP0923,Retail,Canterbury,Permanent,2020-11-26
+EMP0924,Healthcare,Auckland,Permanent,2020-02-14
+EMP0925,Manufacturing,Canterbury,Permanent,2020-07-13
+EMP0926,Hospitality,Auckland,Casual,2020-08-13
+EMP0927,Retail,Bay of Plenty,Fixed-term,2021-04-15
+EMP0928,Retail,Wellington,Permanent,2020-04-13
+EMP0929,Healthcare,Bay of Plenty,Permanent,2022-09-06
+EMP0930,Education,Canterbury,Casual,2021-06-23
+EMP0931,Manufacturing,Auckland,Permanent,2020-03-30
+EMP0932,Retail,Wellington,Fixed-term,2020-01-25
+EMP0933,Education,Canterbury,Permanent,2020-09-23
+EMP0934,Hospitality,Bay of Plenty,Permanent,2020-03-08
+EMP0935,Retail,Canterbury,Permanent,2020-02-18
+EMP0936,Retail,Waikato,Permanent,2020-06-07
+EMP0937,Healthcare,Wellington,Permanent,2022-05-31
+EMP0938,Hospitality,Waikato,Permanent,2021-04-03
+EMP0939,Manufacturing,Auckland,Casual,2022-07-11
+EMP0940,Education,Bay of Plenty,Casual,2021-07-11
+EMP0941,Hospitality,Wellington,Permanent,2020-10-28
+EMP0942,Hospitality,Canterbury,Permanent,2020-04-02
+EMP0943,Retail,Bay of Plenty,Permanent,2020-06-09
+EMP0944,Healthcare,Canterbury,Fixed-term,2021-06-06
+EMP0945,Retail,Waikato,Casual,2020-09-28
+EMP0946,Retail,Canterbury,Permanent,2021-11-26
+EMP0947,Construction,Wellington,Permanent,2020-11-27
+EMP0948,Construction,Bay of Plenty,Permanent,2020-01-19
+EMP0949,Manufacturing,Wellington,Casual,2020-09-16
+EMP0950,Retail,Canterbury,Fixed-term,2020-05-04
+EMP0951,Education,Auckland,Casual,2020-09-01
+EMP0952,Education,Wellington,Fixed-term,2020-05-20
+EMP0953,Education,Waikato,Permanent,2022-04-12
+EMP0954,Construction,Auckland,Permanent,2021-08-22
+EMP0955,Education,Bay of Plenty,Permanent,2020-05-16
+EMP0956,Hospitality,Wellington,Fixed-term,2022-09-14
+EMP0957,Retail,Wellington,Fixed-term,2022-09-07
+EMP0958,Education,Waikato,Permanent,2021-07-20
+EMP0959,Construction,Bay of Plenty,Permanent,2020-12-14
+EMP0960,Construction,Waikato,Permanent,2020-01-10
+EMP0961,Retail,Auckland,Permanent,2020-09-03
+EMP0962,Construction,Wellington,Casual,2021-11-02
+EMP0963,Healthcare,Bay of Plenty,Permanent,2022-04-14
+EMP0964,Retail,Waikato,Fixed-term,2021-11-05
+EMP0965,Construction,Auckland,Permanent,2022-05-07
+EMP0966,Manufacturing,Auckland,Fixed-term,2020-04-25
+EMP0967,Hospitality,Waikato,Permanent,2020-03-22
+EMP0968,Retail,Auckland,Permanent,2020-02-27
+EMP0969,Education,Bay of Plenty,Casual,2022-05-04
+EMP0970,Education,Canterbury,Permanent,2020-04-14
+EMP0971,Hospitality,Wellington,Casual,2020-10-04
+EMP0972,Education,Bay of Plenty,Permanent,2021-08-02
+EMP0973,Hospitality,Canterbury,Permanent,2021-10-22
+EMP0974,Construction,Waikato,Fixed-term,2021-02-06
+EMP0975,Hospitality,Waikato,Permanent,2020-11-22
+EMP0976,Education,Bay of Plenty,Permanent,2020-05-11
+EMP0977,Education,Waikato,Permanent,2021-09-19
+EMP0978,Hospitality,Bay of Plenty,Permanent,2021-01-02
+EMP0979,Construction,Waikato,Permanent,2021-04-19
+EMP0980,Retail,Wellington,Casual,2021-02-24
+EMP0981,Healthcare,Canterbury,Permanent,2020-10-09
+EMP0982,Hospitality,Waikato,Permanent,2021-06-19
+EMP0983,Education,Waikato,Permanent,2022-08-10
+EMP0984,Healthcare,Bay of Plenty,Permanent,2020-10-05
+EMP0985,Hospitality,Bay of Plenty,Permanent,2020-06-29
+EMP0986,Manufacturing,Auckland,Permanent,2022-01-30
+EMP0987,Retail,Bay of Plenty,Fixed-term,2021-11-10
+EMP0988,Manufacturing,Bay of Plenty,Permanent,2021-05-29
+EMP0989,Construction,Waikato,Casual,2020-02-07
+EMP0990,Construction,Waikato,Fixed-term,2022-08-22
+EMP0991,Hospitality,Wellington,Permanent,2021-12-02
+EMP0992,Hospitality,Auckland,Permanent,2022-08-04
+EMP0993,Manufacturing,Auckland,Permanent,2021-01-13
+EMP0994,Manufacturing,Waikato,Casual,2021-05-18
+EMP0995,Manufacturing,Bay of Plenty,Permanent,2022-08-25
+EMP0996,Healthcare,Canterbury,Permanent,2022-07-26
+EMP0997,Education,Canterbury,Permanent,2020-09-10
+EMP0998,Healthcare,Auckland,Casual,2020-01-10
+EMP0999,Manufacturing,Auckland,Permanent,2021-07-13
